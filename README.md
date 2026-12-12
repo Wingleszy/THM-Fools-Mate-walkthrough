@@ -1,4 +1,4 @@
-# Fools mate - TryHackMe Writeup
+# 💻 Fools mate - TryHackMe Writeup
 ##  Информация о комнате
 - **Название:** Fools Mate
 - **Платформа:** TryHackMe
